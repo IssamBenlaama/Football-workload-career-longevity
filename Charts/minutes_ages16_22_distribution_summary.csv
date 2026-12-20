@@ -1,0 +1,9 @@
+metric,minutes,players,saka_percentile
+P10,12.0,1216,
+P25,65.75,1216,
+Median,465.0,1216,
+P75,2514.0,1216,
+P90 heavy-load threshold,5994.0,1216,
+P95,7788.25,1216,
+P99,11677.699999999964,1216,
+Bukayo Saka,15121.0,1216,99.95888157894737

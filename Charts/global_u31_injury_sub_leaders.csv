@@ -1,0 +1,16 @@
+player_id,name,birth_year,position,current_club_name,comp_id,inj_subs,player_key,u26_min,all_comp_mins,rate_10k
+345886,Rubén Vargas,1998,Attack,Sevilla FC,ES1,14,rubenvargas,671,12465.0,11.231448054552748
+284165,Steven Bergwijn,1997,Attack,Al-Ittihad Football Club,SA1,14,stevenbergwijn,2477,19154.0,7.309178239532213
+234781,Maxwel Cornet,1996,Attack,Genoa CFC,IT1,15,maxwelcornet,7294,15003.0,9.998000399920016
+411295,Raphinha,1996,Attack,FC Barcelona,ES1,15,raphinha,2072,27556.0,5.443460589345333
+288230,Ousmane Dembélé,1997,Attack,Paris Saint-Germain,FR1,16,ousmanedembele,9572,24280.0,6.589785831960461
+153084,Leon Goretzka,1995,Midfield,Bayern Munich,L1,16,leongoretzka,13651,30210.0,5.29625951671632
+401923,Victor Osimhen,1998,Attack,Galatasaray,TR1,16,victorosimhen,8104,20726.0,7.719772266718132
+342229,Kylian Mbappé,1998,Attack,Real Madrid,ES1,17,kylianmbappe,19236,33003.0,5.151046874526558
+387626,Leon Bailey,1997,Attack,Associazione Sportiva Roma,IT1,17,leonbailey,7500,21623.0,7.861998797576654
+442891,Martin Terrier,1997,Attack,Bayer 04 Leverkusen,L1,18,martinterrier,2684,16006.0,11.245782831438211
+286297,Lorenzo Pellegrini,1996,Midfield,Associazione Sportiva Roma,IT1,18,lorenzopellegrini,10626,27252.0,6.605019815059445
+243714,Kingsley Coman,1996,Attack,Al-Nassr Football Club,SA1,20,kingsleycoman,10348,21071.0,9.491718475630012
+392085,Nicolò Zaniolo,1999,Attack,Udinese Calcio,IT1,21,nicolozaniolo,6130,12444.0,16.875602700096433
+331726,Tammy Abraham,1997,Attack,Beşiktaş Jimnastik Kulübü,TR1,23,tammyabraham,8825,17360.0,13.248847926267281
+433177,Bukayo Saka,2001,Attack,Arsenal FC,GB1,27,bukayosaka,17343,22597.0,11.948488737443023

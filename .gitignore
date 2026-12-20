@@ -1,0 +1,14 @@
+# Raw FBref HTML snapshots (~180 MB) and Transfermarkt DuckDB (~210 MB + temp files)
+Bundesliga/*.html
+La Liga/*.html
+Ligue 1/*.html
+Premier League/*.html
+Serie A/*.html
+transfermarkt-datasets.duckdb
+transfermarkt-datasets.duckdb.tmp/
+*.zip
+__pycache__/
+*.pyc
+.netlify/
+.DS_Store
+Thumbs.db
